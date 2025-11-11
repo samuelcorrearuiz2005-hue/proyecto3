@@ -1,0 +1,11 @@
+<div>
+  <input [(ngModel)]="query" placeholder="Buscar..." />
+  <button (click)="onSearch()">Buscar</button>
+</div>
+<ul>
+  <li *ngFor="let it of results">
+    <strong>{{ it.title }}</strong> - {{ it.content }}
+    <button (click)="toggleFavorite(it)">{{ favoritesMap[it.id] ? '★' : '☆' }}</button>
+    <button (click)="leerAhora(it)">Leer ahora</button>
+  </li>
+</ul>

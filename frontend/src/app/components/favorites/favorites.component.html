@@ -1,0 +1,14 @@
+<h3>Favoritos</h3>
+<ul>
+  <li *ngFor="let f of favorites">
+    {{ f.title }}
+    <button (click)="leerAhora(f)">Leer ahora</button>
+  </li>
+</ul>
+
+<h4>Lista "Leyendo ahora"</h4>
+<ul>
+  <li *ngFor="let r of (readingNow$ | async)">
+    {{ r.title }}
+  </li>
+</ul>
